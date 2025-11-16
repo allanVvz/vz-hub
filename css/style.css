@@ -1,0 +1,102 @@
+body {
+  background-color: #0a0a0a;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+.menu {
+  background-color: #000000;
+  padding: 10px;
+  display: flex;
+  align-items: left;
+}
+
+.menu a {
+  color: #bbb;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+.menu a:hover {
+  color: #fff;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff00cc, #3333ff);
+  margin-top: 40px;
+}
+
+h1 {
+  color: #f7f7f7;
+  margin-top: 10px;
+  font-size: 27px;
+}
+
+h2 {
+  color: #ffffff;
+  margin-top: 10px;
+  font-size: 24px;
+}
+
+.subtitle {
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  width: 460px;                /* mais fino */
+  padding: 18px 22px;          /* menos gordo */
+  border-radius: 16px;         /* mais moderno */
+  text-decoration: none;
+  color: #e0e0e0;
+
+  text-align: left;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+  /* sombra elegante */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+
+  /* deixa mais comprido */
+  min-height: 80px;           
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  margin-bottom: 13px;        /* remove o "grudado" */
+}
+
+.card:hover {
+  transform: translateY(-4px) scale(1.02); /* movimento suave */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  background: #222;            /* leve mudança no hover */
+}
+
+.card:hover {
+  background-color: #292929;
+  transform: scale(1.03);
+}
+
+.card h2 {
+  margin: 0;
+  color: #fff;
+}
+
+.card p {
+  color: #bbb;
+  font-size: 14px;
+  display: flex;
+  text-align: left;
+}

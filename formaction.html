@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+<body>
+  <header>
+    <nav class="menu">
+      <ul>
+        <a href="index.html">Início</a>
+        <a href="form.html" class="active">Formulário</a>
+        <a href="about.html">Sobre</a>
+      </ul>
+    </nav>
+  </header>
+  
+    <main class="container">
+
+    <h1>Dados Enviados</h1>
+    <div id="dados"></div>
+    </main>
+    <script>
+      const nome = localStorage.getItem("form_nome");
+      const email = localStorage.getItem("form_email");
+      const idade = localStorage.getItem("form_idade");
+
+      const div = document.getElementById("dados");
+
+      if (nome && email && idade) {
+        div.innerHTML = `
+          <p><strong>Nome:</strong> ${nome}</p>
+          <p><strong>Email:</strong> ${email}</p>
+          <p><strong>Idade:</strong> ${idade}</p>
+        `;
+      } else {
+        div.innerHTML = "<p>Nenhum dado foi recebido.</p>";
+      }
+
+    </script>
+  </body>
+</html>

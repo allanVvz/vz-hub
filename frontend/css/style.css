@@ -6,9 +6,14 @@ body {
   margin: 0;
 }
 
+.bg-light {
+    --bs-bg-opacity: 1;
+    background-color: #0a0a0a !important;
+}
+
 .menu {
-  background-color: #000000;
-  padding: 10px;
+  background-color: #000000 !important;
+  padding-top: 20px;
   display: flex;
   align-items: left;
 }
@@ -57,7 +62,7 @@ h2 {
 
 .card {
   background: #1a1a1a;
-  width: 460px;                /* mais fino */
+  min-width: 460px;                /* mais fino */
   padding: 18px 22px;          /* menos gordo */
   border-radius: 16px;         /* mais moderno */
   text-decoration: none;
@@ -99,4 +104,15 @@ h2 {
   font-size: 14px;
   display: flex;
   text-align: left;
+}
+
+#suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+}
+
+#suggestions .dropdown-item {
+  cursor: pointer;
 }

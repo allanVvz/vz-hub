@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário</title>
+
+    <!-- BOOTSTRAP -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- SCRIPTS -->
+    <script src="js/include.js" defer></script>
+    <script src="js/form.js" defer></script>
+  </head>
+
+  <body>
+    <header id="header"></header>
+
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+
+          <div class="card shadow p-4">
+            <h3 class="text-center mb-4">Preencha o Formulário</h3>
+
+            <form id="userForm">
+
+              <div class="mb-3">
+                <label class="form-label">Nome</label>
+                <input type="text" id="nome" name="nome" class="form-control" required />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">E-mail</label>
+                <input type="email" id="email" name="email" class="form-control" required />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Idade</label>
+                <input type="number" id="idade" name="idade" class="form-control" min="16" max="120" required />
+              </div>
+
+              <!-- Produto + autocomplete -->
+              <div class="mb-3 position-relative">
+                <label for="produto" class="form-label">Produto</label>
+                <input
+                  type="text"
+                  id="produto"
+                  class="form-control"
+                  autocomplete="off"
+                  placeholder="Comece a digitar..."
+                />
+
+                <div
+                  id="suggestions"
+                  class="dropdown-menu w-100"
+                  style="max-height: 220px; overflow-y: auto;"
+                ></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">Enviar</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

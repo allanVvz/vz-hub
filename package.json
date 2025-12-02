@@ -1,5 +1,7 @@
 {
   "dependencies": {
-    "dotenv": "^17.2.3"
+    "dotenv": "^17.2.3",
+    "err": "^2.1.13",
+    "throw": "^1.1.1"
   }
 }
